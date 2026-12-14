@@ -1,220 +1,216 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Partido State University</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
-</head>
-<style >
-  *{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-  }
-  .head {
-    height: 350px;
-    padding-top: 40px;
-  }
-  .head h1 {
-    text-align: center;
-    color: darkblue;
-    font-size: 3rem;
-  }
-  
-  .head p {
-    color: blue;
-    margin: 5px;
-    text-align: center;
-  }
-  
-  .a {
-    height: 300px;
-    display: flex;
-    flex-direction: column;
-    place-items: center;
-  }
-  .yo p {
-    text-align: center;
-    margin: 10px;
-  }
-  .box {
-    height: 50px;
-    margin: 0;
-    width: 300px;
-  }
- .a a {
-   text-align: center;
-   padding: 40px;
-   margin: 0;
-  }
-  h4 {
-    font-size: 1rem;
-    text-align: center;
-    padding-top: 15px;
-    background: darkblue;
-    height: 50px;
-    color: white;
-    margin: 4px;
-    border-radius: 50px;
-  }
- .active {
-  background: darkred;
-  color: white;
-  transform: scale(1.05);
-  transition: 1s;
-}
-  input {
-    background: mintcream;
-    height: 50px;
-    width: 300px;
-    border-radius: 10px;
-    font-size: 1rem;
-    text-align: center;
-  }
-  
-  .choose {
-    display: none;
-  }
-  .choose h1 {
-    text-align: center;
-    color: darkblue;
-    font-size: 1.5rem;
-    padding: 50px 0 20px 0;
-  }
-  
-  .choose p {
-    text-align: center;
-    color: blue;
-  }
-  .b {
-    margin: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .b  {
-    margin: 20px;
-  }
-  .b a {
-    margin: 5px;
-    text-decoration: none;
-  }
-.b a h2{
-  text-align: center;
-  font-size: 1rem;
-  border: 1px solid navy;
-  height: 50px;
-  width: 380px;
-  padding: 50px 0 50px 0;
-  padding-top: 25px;
-  border-radius: 10px;
-  background: mintcream;
-  color: blue;
-}
-</style>
-<body>
+      .head {
+        height: 350px;
+        padding-top: 40px;
+      }
 
-  <div class="container">
-  <div class="head">
-    <h1>PARTIDO</h1>
-    <h1>STATE</h1>
-    <h1>UNIVERSITY</h1>
-    <p>Where beauty meet your ambitions.</p>
-  </div>
-  
-  <div class="a">
-    <div class="box">
-      <input type="text" name="" id="name" placeholder="TYPE YOUR NAME HERE!" required/>
-    </div>
-    
-    <div class="box">
-      <a id="btn" href="#"> <h4>LOG IN</h4> </a>
-    </div>
-    
-  </div>
-<div>
-<a href="#"><div class="yo">
-      <p>CREATE NEW ACCOUNT </p>
-    </div></a>
-      <a href="#"><div class="yo">
-     <p>Can't Access?</p>
-    </div></a>
-</div>
+      .head h1 {
+        text-align: center;
+        color: darkblue;
+        font-size: 3rem;
+      }
 
-</div>
-  <div class="choose">
-      
-      <h1>WELCOME ASPIRING PARSU STUDENTS!</h1>
-      
-      <p>Explore your dream campus, click below to view.</p>
-      
-      <div class="b">
-        <a href="#">
-          <h2>PARSU GOA MAIN CAMPUS</h2> 
-        </a>
-        
-        <a href="#">
-          <h2>PARSU SAN-JOSE CAMPUS</h2>
-        </a>
-        <a href="#">
-          <h2>PARSU LAGONOY CAMPUS</h2>
-        </a>
-        
-        <a href="#">
-          <h2>PARSU SAGNAY CAMPUS</h2>
-        </a>
-        
-        <a href="#">
-          <h2>PARSU TINAMBAC CAMPUS</h2>
-        </a>
-        <a href="#">
-          <h2> PARSU CARAMOAN CAMPUS </h2>
-      </a>
+      .head p {
+        color: blue;
+        margin: 5px;
+        text-align: center;
+      }
+
+      .a {
+        height: 300px;
+        display: flex;
+        flex-direction: column;
+        place-items: center;
+      }
+
+      .aa p {
+        text-align: center;
+        margin: 10px;
+      }
+
+      .box {
+        height: 50px;
+        margin: 0;
+        width: 300px;
+      }
+
+      .a a {
+        text-align: center;
+        padding: 40px;
+        margin: 0;
+      }
+
+      .login-btn {
+        font-size: 1rem;
+        text-align: center;
+        background: darkblue;
+        height: 50px;
+        width: 300px;
+        color: white;
+        margin: 4px;
+        border-radius: 50px;
+        border: none;
+        cursor: pointer;
+      }
+
+      .active {
+        background: darkred;
+        color: white;
+        transform: scale(1.05);
+        transition: 1s;
+      }
+
+      input {
+        background: mintcream;
+        height: 50px;
+        width: 300px;
+        border-radius: 10px;
+        font-size: 1rem;
+        text-align: center;
+      }
+
+      .choose {
+        display: none;
+      }
+
+      .choose h1 {
+        text-align: center;
+        color: darkblue;
+        font-size: 1.5rem;
+        padding: 50px 0 20px 0;
+      }
+
+      .choose p {
+        text-align: center;
+        color: blue;
+      }
+
+      .b {
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .b a {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        font-size: 1rem;
+        border: 1px solid navy;
+        min-height: 50px;
+        width: 380px;
+        max-width: 100%;
+        padding: 25px 10px;
+        border-radius: 10px;
+        background: mintcream;
+        color: blue;
+        margin: 5px 0;
+      }
+
+      .campus-section {
+      }
+
+      .campus-section h2 {
+        color: darkblue;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+      }
+
+      .campus-section p {
+        color: blue;
+      }
+
+      .c {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header class="head">
+        <h1>PARTIDO</h1>
+        <h1>STATE</h1>
+        <h1>UNIVERSITY</h1>
+        <p>Where beauty meet your ambitions.</p>
+      </header>
+
+      <section class="a">
+        <div class="box">
+          <input type="text" id="name" placeholder="TYPE YOUR NAME HERE!" />
+        </div>
+        <div class="box">
+          <button type="button" id="loginBtn" class="login-btn">LOG IN</button>
+        </div>
+      </section>
+
+      <div class="aa">
+        <a href="#"><p>CREATE NEW ACCOUNT</p></a>
+        <a href="#"><p>Can't Access?</p></a>
       </div>
+    </main>
 
-    
-    
+    <section class="choose">
+      <h1>WELCOME ASPIRING PARSU STUDENTS!</h1>
+      <p>Explore your dream campus, click below to view.</p>
+      <div class="b">
+        <a href="#goa">PARSU GOA MAIN CAMPUS</a>
+        <a href="#san-jose">PARSU SAN-JOSE CAMPUS</a>
+        <a href="#lagonoy">PARSU LAGONOY CAMPUS</a>
+        <a href="#sagnay">PARSU SAGNAY CAMPUS</a>
+        <a href="#tinambac">PARSU TINAMBAC CAMPUS</a>
+        <a href="#caramoan">PARSU CARAMOAN CAMPUS</a>
+      </div>
+    </section>
+
     <script>
-    const login = document.querySelector(".container");
-    const you = document.querySelector(".choose");
-      const btn = document.querySelector(".container .a a");
-      const nameInput = document.querySelector(".box input")
-      
-      const display = document.querySelector(".box h4")
-      
-      const students= [
-        {name: "arjay", section: "BSIT 1-C"},
-        {name: "arjon", section: "BSIT 1-B"},
-        {name: "paul", section: "BSIT 1-C"},
-        {name: "john vincent", section: "BSIT 1-B"},
-        {name: "luis", section: "BSIT 1-B"},
+      const login = document.querySelector(".container");
+      const you = document.querySelector(".choose");
+      const btn = document.querySelector("#loginBtn");
+      const nameInput = document.querySelector(".box input");
+      const display = document.querySelector("#loginBtn");
+      const campusBox = document.querySelector(".c");
+      const campusLinks = document.querySelectorAll(".b a");
+      const campusSections = document.querySelectorAll(".campus-section");
 
-
+      const students = [
+        { name: "arjay", section: "BSIT 1-C" },
+        { name: "arjon", section: "BSIT 1-B" },
+        { name: "luis", section: "BSIT 1-C" },
+        { name: "jazzel", section: "BSIT 1-B" },
+        { name: "john vincent", section: "BSIT 1-B" },
+        { name: "paul", section: "BSIT 1-C" },
       ];
-      
+
       btn.addEventListener("click", () => {
         const user = nameInput.value.toLowerCase().trim();
-        
-    const found = students.find(student => student.name == user);
-    
-    if (found) {
-      
-        login.style.display = "none";
-        you.style.display= "block";
-    }else {
-      nameInput.value = "";
-      display.textContent = "Wrong Username, try again!";
-      display.classList.add("active");
-    }
+        const found = students.find((student) => student.name == user);
+        if (found) {
+          login.style.display = "none";
+          you.style.display = "block";
+        } else {
+          nameInput.value = "";
+          display.textContent = "Wrong Username, try again!";
+          display.classList.add("active");
+        }
       });
 
-nameInput.addEventListener("input", () => {
-  display.textContent = "LOG IN";
-  display.classList.remove("active");
-});
+      nameInput.addEventListener("input", () => {
+        display.textContent = "LOG IN";
+        display.classList.remove("active");
+      });
     </script>
-
-</body>
-
+  </body>
 </html>
